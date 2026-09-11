@@ -152,18 +152,19 @@ input[type="radio"] {
       }
     
       .nav-links {
-        display: none;
         position: fixed;
-        top: 0;
+        top: 100px;
         left: 0;
-        right: 0;
-        bottom: 0;
-        background-color: #005a32;
+        width: 100%;
+        height: auto;
+        display: none;
         flex-direction: column;
-        justify-content: center;
+        justify-content: flex-start;
         align-items: center;
-        gap: 2rem;
-        z-index: 90;
+        padding: 2rem;
+        gap: 1.5rem;
+        background-color: #005a32;
+        z-index: 1000;
       }
     
       .nav-links.active {
