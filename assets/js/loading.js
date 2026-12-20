@@ -1,3 +1,3 @@
 setTimeout(function() {
   window.location.href = "./pages/landing-page.html";
-  }, 3000);
+  }, 2500);
